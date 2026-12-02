@@ -1,4 +1,7 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Compiled Java output
 bin/
 out/
-RayBot-AI.iml
-.idea/
